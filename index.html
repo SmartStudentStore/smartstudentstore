@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartStudentStore — Free Study Resources</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- =====================
+       DONATION BANNER
+       ===================== -->
+  <div class="donation-banner" id="donationBanner">
+    <p>❤️ All resources are 100% free! <strong>Enjoying them? Consider a small donation to keep us going.</strong></p>
+    <a href="https://paypal.me/ShahabEsmailNia" target="_blank" class="btn-donate-banner">☕ Donate</a>
+    <button class="banner-close" onclick="document.getElementById('donationBanner').style.display='none'" aria-label="Close">×</button>
+  </div>
+
+  <!-- =====================
+       HEADER
+       ===================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <!-- LOGO -->
+      <a href="index.html" class="logo">
+        <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Book base -->
+          <rect x="5" y="10" width="28" height="22" rx="3" fill="#EEF2FF" stroke="#5B4FE8" stroke-width="2"/>
+          <line x1="19" y1="10" x2="19" y2="32" stroke="#5B4FE8" stroke-width="2"/>
+          <!-- Pages lines left -->
+          <line x1="9" y1="15" x2="16" y2="15" stroke="#A5B4FC" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="9" y1="19" x2="16" y2="19" stroke="#A5B4FC" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="9" y1="23" x2="16" y2="23" stroke="#A5B4FC" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- Pages lines right -->
+          <line x1="22" y1="15" x2="29" y2="15" stroke="#A5B4FC" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="22" y1="19" x2="29" y2="19" stroke="#A5B4FC" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="22" y1="23" x2="29" y2="23" stroke="#A5B4FC" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- Star / lightbulb accent -->
+          <circle cx="29" cy="9" r="6" fill="#5B4FE8"/>
+          <text x="29" y="13" text-anchor="middle" font-size="8" fill="#FFD700">★</text>
+        </svg>
+        <span>SmartStudentStore</span>
+      </a>
+
+      <nav class="site-nav">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="https://paypal.me/ShahabEsmailNia" target="_blank" style="color: var(--accent);">Donate ❤️</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =====================
+       HERO
+       ===================== -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-tag">🎓 For Students, By Students</div>
+      <h1>Study Smarter.<br>Completely Free.</h1>
+      <p>Premium study resources, AI prompts, class notes, and more — all free, forever. No sign-up needed.</p>
+      <div class="hero-badges">
+        <span class="badge">🤖 AI Study Prompts</span>
+        <span class="badge">📝 Class Notes</span>
+        <span class="badge">✅ 100% Free</span>
+        <span class="badge">⚡ Instant Access</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================
+       PRODUCTS
+       ===================== -->
+  <section class="products-section" id="products">
+    <div class="section-title">
+      <h2>Free Study Resources</h2>
+      <p>Click any product to learn more and get instant access — no account required.</p>
+    </div>
+
+    <div class="products-grid">
+
+      <!-- PRODUCT 1: AI Study Prompts -->
+      <div class="product-card">
+        <div class="product-card-thumb">
+          🤖
+          <span class="product-card-badge">Free</span>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">AI Tools</div>
+          <h3>Ultimate AI Study Prompts for Claude</h3>
+          <p>A powerful collection of carefully crafted Claude prompts to help you study faster, understand harder topics, and ace your exams.</p>
+          <ul class="product-card-features">
+            <li>1 ready-to-use study prompt</li>
+            <li>Works with Claude (free &amp; pro)</li>
+            <li>Covers any subject or course</li>
+            <li>Includes flashcard &amp; quiz prompts</li>
+          </ul>
+          <div class="product-card-footer">
+            <span class="price-tag">FREE</span>
+            <a href="product-ai-prompts.html" class="btn-primary">View Product →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMING SOON: ORGO281 -->
+      <div class="product-card" style="opacity:0.7; pointer-events:none;">
+        <div class="product-card-thumb" style="background: linear-gradient(135deg,#FFF7ED,#FEF3C7);">
+          🧪
+          <span class="product-card-badge" style="background:#F59E0B;">Coming Soon</span>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category" style="color:#F59E0B;">Class Notes</div>
+          <h3>ORGO 281 — Queen's University Notes</h3>
+          <p>Full organic chemistry notes for ORGO 281 at Queen's University. Reactions, mechanisms, and everything you need to pass.</p>
+          <div class="product-card-footer">
+            <span class="price-tag">FREE</span>
+            <span class="btn-primary" style="background:#ccc; cursor:default;">Coming Soon</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================
+       ABOUT
+       ===================== -->
+  <section class="about-section" id="about">
+    <div class="about-inner">
+      <h2>Why SmartStudentStore?</h2>
+      <p>
+        We believe great study materials shouldn't cost anything. SmartStudentStore was built by students who were tired of paying for resources that should be free. Everything here is offered at zero cost — and if it helps you, a small donation keeps the lights on and lets us create more. 🙏
+      </p>
+    </div>
+  </section>
+
+  <!-- =====================
+       FOOTER
+       ===================== -->
+  <footer class="site-footer">
+    <p><strong>SmartStudentStore</strong> &nbsp;·&nbsp; Made with ❤️ for students everywhere &nbsp;·&nbsp; All resources are free</p>
+    <p style="margin-top:6px; font-size:0.8rem;">© 2026 SmartStudentStore</p>
+  </footer>
+
+</body>
+</html>
