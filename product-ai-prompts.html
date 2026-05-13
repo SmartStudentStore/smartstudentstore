@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AI Study Prompts for Claude — SmartStudentStore</title>
   <link rel="stylesheet" href="styles.css" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KR4H00S3HH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KR4H00S3HH');
+  </script>
 </head>
 <body>
 
@@ -87,7 +95,7 @@
       <div class="price-display">FREE</div>
       <div class="price-sub">No sign-up required · Instant access</div>
 
-      <button class="btn-get" id="getAccessBtn" onclick="showDonateModal()">
+      <button class="btn-get" id="getAccessBtn" onclick="showDonateModal(); gtag('event', 'click', {event_category: 'Product', event_label: 'Get Free Access Button'})">
         Get Free Access →
       </button>
 
@@ -112,10 +120,10 @@
       <h2>Before you grab this...</h2>
       <p>These prompts are 100% free. But if they save you even one stressful night, would you consider buying us a coffee? Even $1 helps us keep creating resources for students like you.</p>
       <div class="modal-actions">
-        <a href="https://paypal.me/ShahabEsmailNia" target="_blank" class="btn-donate-modal" onclick="skipDonate()">
+        <a href="https://paypal.me/ShahabEsmailNia" target="_blank" class="btn-donate-modal" onclick="skipDonate(); gtag('event', 'click', {event_category: 'Donate', event_label: 'Popup Donate Button'})">
           ☕ Donate before downloading
         </a>
-        <button class="btn-skip" onclick="skipDonate()">No thanks, take me to the resource →</button>
+        <button class="btn-skip" onclick="skipDonate(); gtag('event', 'click', {event_category: 'Donate', event_label: 'Popup Skip Button'})">No thanks, take me to the resource →</button>
       </div>
     </div>
   </div>

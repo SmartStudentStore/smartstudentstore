@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SmartStudentStore — Free Study Resources</title>
   <link rel="stylesheet" href="styles.css" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KR4H00S3HH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KR4H00S3HH');
+  </script>
 </head>
 <body>
 
@@ -13,7 +21,7 @@
        ===================== -->
   <div class="donation-banner" id="donationBanner">
     <p>❤️ All resources are 100% free! <strong>Enjoying them? Consider a small donation to keep us going.</strong></p>
-    <a href="https://paypal.me/ShahabEsmailNia" target="_blank" class="btn-donate-banner">☕ Donate</a>
+    <a href="https://paypal.me/ShahabEsmailNia" target="_blank" class="btn-donate-banner" onclick="gtag('event', 'click', {event_category: 'Donate', event_label: 'Banner Donate Button'})">☕ Donate</a>
     <button class="banner-close" onclick="document.getElementById('donationBanner').style.display='none'" aria-label="Close">×</button>
   </div>
 
@@ -46,7 +54,7 @@
       <nav class="site-nav">
         <a href="#products">Products</a>
         <a href="#about">About</a>
-        <a href="https://paypal.me/ShahabEsmailNia" target="_blank" style="color: var(--accent);">Donate ❤️</a>
+        <a href="https://paypal.me/ShahabEsmailNia" target="_blank" style="color: var(--accent);" onclick="gtag('event', 'click', {event_category: 'Donate', event_label: 'Nav Donate Button'})">Donate ❤️</a>
       </nav>
     </div>
   </header>
@@ -97,7 +105,7 @@
           </ul>
           <div class="product-card-footer">
             <span class="price-tag">FREE</span>
-            <a href="product-ai-prompts.html" class="btn-primary">View Product →</a>
+            <a href="product-ai-prompts.html" class="btn-primary" onclick="gtag('event', 'click', {event_category: 'Product', event_label: 'View AI Prompts Product'})">View Product →</a>
           </div>
         </div>
       </div>

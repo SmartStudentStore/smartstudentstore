@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Get Your Prompts — SmartStudentStore</title>
   <link rel="stylesheet" href="styles.css" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KR4H00S3HH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KR4H00S3HH');
+  </script>
 </head>
 <body>
 
@@ -57,6 +65,7 @@
         href="universal_study_prompt.docx"
         download="Ultimate_AI_Study_Prompts_for_Claude.docx"
         class="btn-download"
+        onclick="gtag('event', 'click', {event_category: 'Download', event_label: 'AI Prompts Download'})"
       >
         ⬇️ Download Free Prompt Doc
       </a>
@@ -87,6 +96,7 @@
         href="https://paypal.me/ShahabEsmailNia"
         target="_blank"
         class="btn-donate-main"
+        onclick="gtag('event', 'click', {event_category: 'Donate', event_label: 'Fulfillment Donate Button'})"
       >
         ☕ Support Us — Donate
       </a>
